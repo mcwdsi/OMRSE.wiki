@@ -1,9 +1,10 @@
+Background## 
 We have a use case to represent households and housing units in the Modeling Infectious Disease Agent Study (MIDAS) Informatics Services Group (ISG). Specifically, we are representing synthetic ecosystem datasets, which are datasets that are derived from so-called "micro-samples" of actual census data.  To build agent-based epidemic simulators, researchers will often take samples of census data and expand them back up to the size of the entire population according to statistical algorithms that ensure the re-created overall population dataset matches the actual population in terms of race, gender, ethnicity, geographical distribution, and so on.
 
 For modelers, finding a synthetic ecosystem that meets their needs in terms of geography, other entities represented (such as households, schools, and workplaces) is a key issue.  We are building the Ontology-based Catalog for Infectious Disease Epidemiology (OBC.ide) to help modelers and analysts find synthetic ecosystems and other information resources.
 
 We wish to transform some existing synthetic ecosystem data into RDF and need key ontology classes for it.  Two of these classes are housing unit and household.
-
+Preliminaries## 
 Because our synthetic ecosystem data are based on US Census data, we propose initially to use definitions from the US Census:
 
 <b>household</b>: The Census defines it as ...<i>all the people who occupy a housing unit.</i>  <a href="http://www.census.gov/cps/about/cpsdef.html">source</a>
@@ -21,6 +22,16 @@ One key issue to decide is what about house boats and recreational vehicles?  Th
 Here is how the US Census addresses the issue: <i>Both occupied and vacant housing units are included in the housing unit inventory, except that recreational vehicles, boats, vans, tents, railroad cars, and the like are included only if they are occupied as someone's usual place of residence. Vacant mobile homes are included provided they are intended for occupancy on the site where they stand. Vacant mobile homes on dealer's sales lots, at the factory, or in storage yards are excluded from the housing unit inventory.</i>  <a href="https://www.census.gov/popest/about/terms/housing.html">source</a>
 
 So a house boat or a recreational vehicle is only a housing unit if it is someone's "usual place of residence", else it is not.  A mobile home is only a housing unit if it is an architectural structure.
+Definitions## 
+housing unit: a material entity that has as parts one or more sites that serve to (1) protect persons and their possessions from weather (wind, rain, sun, snow) and (2) are designed for sleeping of said persons.
+
+In this sense a cave is not a housing unit until someone adapts it for sleeping there regularly.  This definition seems to cover vehicular residences, architectural residences, and natural geological (and maybe other natural?) formation residences.
+
+Many residences also serve as places to prepare and eat food.
+
+<b>Residence function</b> - the function of a material entity, with one ore more sites as proper parts and that are large enough to contain humans, to protect persons and their possessions from weather and for one ore more of its sites to be the place where humans sleep.
+
+For the U.S. Census then, architectural structures that bear a residence function and vehicles that are realizing a residence function, are housing units.  Also, the U.S. Census says a mobile home does not bear a residence function until it becomes an architectural structure (it is suitably sited and anchored to the ground).
 
 
 
