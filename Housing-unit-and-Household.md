@@ -33,5 +33,5 @@ Many residences also serve as places to prepare and eat food.
 
 For the U.S. Census then, architectural structures that bear a residence function and vehicles that are realizing a residence function, are housing units.  Also, the U.S. Census says a mobile home does not bear a residence function until it becomes an architectural structure (it is suitably sited and anchored to the ground).
 
-Remaining issue: tents.  For U.S. Census, tents are not housing units unless they are realizing a residence function.
+Remaining issue: tents.  For U.S. Census, tents are not housing units unless they are realizing a residence function.  A tent does not have as "firm [a] connection between its foundation and the ground" so we would exclude them as architectural structures.  They don't fit category of vehicle or natural formation either.  
 
