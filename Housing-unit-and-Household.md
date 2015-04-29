@@ -6,6 +6,21 @@ We wish to transform some existing synthetic ecosystem data into RDF and need ke
 
 Because our synthetic ecosystem data are based on US Census data, we propose initially to use definitions from the US Census:
 
-<b>household</b> The Census defines it as ...<i>all the people who occupy a housing unit.</i>  <a href="http://www.census.gov/cps/about/cpsdef.html">source</a>
+<b>household</b>: The Census defines it as ...<i>all the people who occupy a housing unit.</i>  <a href="http://www.census.gov/cps/about/cpsdef.html">source</a>
 
-<b>housing unit</b> The Census says  <i>A house, an apartment or other group of rooms, or a single room, is regarded as a housing unit when it is occupied or intended for occupancy as separate living quarters; that is, when the occupants do not live with any other persons in the structure and there is direct access from the outside or through a common hall.</i>  ibid
+<b>housing unit</b>: The Census says  <i>A house, an apartment or other group of rooms, or a single room, is regarded as a housing unit when it is occupied or intended for occupancy as separate living quarters; that is, when the occupants do not live with any other persons in the structure and there is direct access from the outside or through a common hall.</i>  ibid
+
+Per OMRSE, the entire apartment building would be an instance of <b>architectural structure</b>.  So each apartment unit in it is not an architectural structure.  It is a part of it.  However, in the case of a detached, single-family home, the housing unit is indeed an architectural structure.
+
+So at minimum, a housing unit is a part of an architectural structure (the reflexivity of part of handles the single-family home case).
+
+The Census criterion of direct access from outside or through a hall common to other housing units is a good one.  Also we note that mobile homes are sufficiently attached to the ground when serving as a housing unit to meet the definition of 'architectural structure'.
+
+One key issue to decide is what about house boats and recreational vehicles?  They clearly are not architectural structures (lack connection to ground).  But they serve a particular housing function.
+
+Here is how the US Census addresses the issue: <i>Both occupied and vacant housing units are included in the housing unit inventory, except that recreational vehicles, boats, vans, tents, railroad cars, and the like are included only if they are occupied as someone's usual place of residence. Vacant mobile homes are included provided they are intended for occupancy on the site where they stand. Vacant mobile homes on dealer's sales lots, at the factory, or in storage yards are excluded from the housing unit inventory.</i>  <a href="https://www.census.gov/popest/about/terms/housing.html">source</a>
+
+So a house boat or a recreational vehicle is only a housing unit if it is someone's "usual place of residence", else it is not.  A mobile home is only a housing unit if it is an architectural structure.
+
+
+
