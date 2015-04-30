@@ -35,3 +35,14 @@ For the U.S. Census then, architectural structures that bear a residence functio
 
 Remaining issue: tents.  For U.S. Census, tents are not housing units unless they are realizing a residence function.  A tent does not have as "firm [a] connection between its foundation and the ground" so we would exclude them as architectural structures.  They don't fit category of vehicle or natural formation either.  
 
+housing unit - a material entity that bears a residence function and that has one or more sites as proper parts that contribute to the realization of this function, whereby 
+
+Okay, so key problem is capturing doors to common hallways.  The idea is that sites are connected to outside via doors (they're connected by windows, too, but let's assume we can define the difference adequately) or they're connected to a common, public area.  Wow, what do we mean by public?  Do we need to include the idea of privacy in the definition of housing unit?
+
+A housing unit could have both a door to a common hallway and a door outside to a private, fenced in area.  Or even a door out to a deck.
+
+Plus, per the definition of 'site' in BFO, each room is a site.
+
+So if we say door has to be outside, we cannot define apartments adequately.  If we say also that door could be to another site, that's too inclusive (then every room is a housing unit).  
+
+So the key is to differentiate the common apartment hallway from the foyer of your house.  Which I think brings us back to privacy.
