@@ -46,3 +46,5 @@ Plus, per the definition of 'site' in BFO, each room is a site.
 So if we say door has to be outside, we cannot define apartments adequately.  If we say also that door could be to another site, that's too inclusive (then every room is a housing unit).  
 
 So the key is to differentiate the common apartment hallway from the foyer of your house.  Which I think brings us back to privacy.
+
+After discussion, we have figured out that the solution is that a housing unit is distinguished by being the bearer of exactly one residence function, which is designed into the structure by humans.  So, each apartment, house, townhouse, tent, RV, etc. is a collection of sites that is the bearer of one residence function.
