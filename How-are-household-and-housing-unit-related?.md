@@ -1,4 +1,4 @@
-The members of the household are participants of the process that realizes the residence function.  Whether they or the housing unit itself is the agent of the process is an interesting question.
+The members of the household are participants of a process that realizes the residence function.  Whether they or the housing unit itself is the agent of the process is an interesting question.
 
 So if we had particulars as follows:
 
