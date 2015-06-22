@@ -14,12 +14,17 @@ One possibility is that both the bestower of the role, and the recipient of the 
 
 Consider the following particulars:
 o1: organization #1
+
 p1: person #1
+
 r1: p1's role as employee of o1
+
 h1: hiring process of p1 by o1
 
 o1  'is participant of'       h1   (note, it's really certain other employees of o1 that participate)
+
 p1  'is participant of'       h1
+
 r1  'begins to exist during'  h1
 
 The key issue is that not all roles are conferred by such processes.
