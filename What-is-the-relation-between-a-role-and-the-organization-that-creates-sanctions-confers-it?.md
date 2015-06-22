@@ -13,6 +13,7 @@ First, we note that BFO2 currently posits that no relational roles exist, so emp
 One possibility is that both the bestower of the role, and the recipient of the role participate in a process whereby the role is conferred to the recipient, and after which the recipient is the bearer of the role:
 
 Consider the following particulars:
+
 o1: organization #1
 
 p1: person #1
@@ -20,6 +21,8 @@ p1: person #1
 r1: p1's role as employee of o1
 
 h1: hiring process of p1 by o1
+
+Then, we say that:
 
 o1  'is participant of'       h1   (note, it's really certain other employees of o1 that participate)
 
