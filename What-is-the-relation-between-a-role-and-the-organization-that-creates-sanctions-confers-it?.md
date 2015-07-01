@@ -41,7 +41,7 @@ The key issue is that not all roles are conferred by such processes.
 **Class restriction of 'declaration'** - (('legally revokes' some 'socio-legal generically dependent continuant') or ('legally transfers' some 'socio-legal generically dependent continuant') or (has_specified_output some 'socio-legal generically dependent continuant')) and (realizes some 'declaration performer role') and (has_agent some 
 (('Homo sapiens' or organization or 'collection of humans' or 'aggregate of organizations') and (bearer_of some 'declaration performer role')))
 
-**The gist** - Some roles are concretizations of SLGDCs.  An SLGDC is created by declaration that involves some agent (the bearer of a declaration performer role) and a declaration target (the bearer of the role that concretizes the SLGDC).
+**The gist** - Some roles are concretizations of SLGDCs.  An SLGDC is created by a declaration that involves some agent (the bearer of a declaration performer role) and a declaration target (the bearer of the role that concretizes the SLGDC).
 
 An employee role is a concretization of a SLGDC.  An employee is the bearer of a role that concretizes an SLGDC that is the specified output of a declaration that had the employer as agent.  
 
@@ -51,10 +51,10 @@ In the case of employee/employer scenarios, the declaration target (or the beare
 
 With this in mind I suggest that we have the following hierarchy in OMRSE:
 
-'role in human social processes'
-     'organism social role'
-          'human social role'
-               'socio-legal human social role' (is_concretization_of some ('socio-legal generically dependent continuant'))
-                    'human role within an organization' (is_concretization_of some ('socio-legal generically dependent continuant' and is_specified_output_of some (declaration and has_agent some (organization or 'aggregate of organizations')))
-                         'student role'
-                         'employee role'
+* 'role in human social processes'
+* * 'organism social role'
+* * * 'human social role'
+* * * * 'socio-legal human social role' (is_concretization_of some ('socio-legal generically dependent continuant'))
+* * * * * 'human role within an organization' (is_concretization_of some ('socio-legal generically dependent continuant' and is_specified_output_of some (declaration and has_agent some (organization or 'aggregate of organizations')))
+* * * * * * 'student role'
+* * * * * * 'employee role'
