@@ -1,4 +1,4 @@
-# Race And Ethnicity in the Census
+# Race And Ethnicity in the US Census
 
 Resources
 
