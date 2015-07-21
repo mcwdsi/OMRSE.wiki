@@ -11,8 +11,10 @@ And
 
 From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than life or accident insurance, is basically a contract of indemnity, not all contracts of indemnity are insurance contracts; rather, an insurance contract is one type of indemnity contract.”
 
-1. An insurance policy is a contract.  More specifically, it's a type of indemnity contract.
+1. An **insurance policy** is a **contract**.  More specifically, it's a type of **indemnity contract**.
+* What's the relationship between a contract and a document act?  Is a contract a SLGDC?
 2. It is distinguished from other indemnity contracts by distributing the risk among a group of persons through an organization.
-3. insurance policies are the result of a document act.
-4. That document act has as participants (1) a group of persons (the insured parties) and (2) the organization that issues the plan. (From 2) The organization and the primary insured persons on the policy are parties to a legal agreement (an insurance policy).  
-5.  An insurance company is an organization and bearer_of some payor_role that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.
+3. insurance policies are the specified output of a document act. (Is this right?)
+4. That document act has as participants (1) a group of persons (the **insured parties**) and (2) the organization that issues the plan. (From 2) The organization and the **primary insured persons on the policy** are parties to a legal agreement (an insurance policy).  
+5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.
+
