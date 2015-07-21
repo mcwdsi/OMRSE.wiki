@@ -19,11 +19,11 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.
 
 ##New Terms 
-**contract**
-**indemnity Contract**
-**insurance Policy**
-**insured parties**
-**insurance company**
-**policy holder**
-**payor role**
-**party to an insurance policy**
+* **contract**
+* **indemnity Contract**
+* **insurance Policy**
+* **insured parties**
+* **insurance company**
+* **policy holder**
+* **payor role**
+* **party to an insurance policy**
