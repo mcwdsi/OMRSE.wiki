@@ -12,7 +12,7 @@ And
 From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than life or accident insurance, is basically a contract of indemnity, not all contracts of indemnity are insurance contracts; rather, an insurance contract is one type of indemnity contract.”
 
 1. An **insurance policy** is a **contract**.  More specifically, it's a type of **indemnity contract**.
-* What's the relationship between a contract and a document act?  Is a contract a SLGDC?
+* What's the relationship between a contract and a document act?  An insurance policy is a contract that is a document that has as parts action, conditional, plan, and objective specifications.  It is the specified output of a document act.
 2. It is distinguished from other indemnity contracts by distributing the risk among a group of persons through an organization.
 3. insurance policies are the specified output of a document act. (Is this right?)
 4. That document act has as participants (1) a group of persons (the **insured parties**) and (2) the organization that issues the plan. (From 2) The organization and the **primary insured persons on the policy** are parties to a legal agreement (an insurance policy).  
