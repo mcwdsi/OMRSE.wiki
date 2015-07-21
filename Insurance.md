@@ -20,8 +20,8 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 
 ##New Terms 
 * **contract**
-* **indemnity Contract**
-* **insurance Policy**
+* **indemnity contract**
+* **insurance policy**
 * **insured parties**
 * **insurance company**
 * **policy holder**
