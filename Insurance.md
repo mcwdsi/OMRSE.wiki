@@ -18,7 +18,8 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 4. That document act has as participants (1) a group of persons (the **insured parties**) and (2) the organization that issues the plan. (From 2) The organization and the **primary insured persons on the policy** are parties to a legal agreement (an insurance policy).  
 5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.
 6. The enrollment date is the day that the payor and insured roles came into existence.  Or perhaps the SLGDCs that the roles concretize. (Note that the insured role is not generically dependent since one cannot transfers one's insurance benefits to another person.)
-##New Terms 
+
+## New Terms 
 * **contract**
 * **indemnity contract**
 * **insurance policy**
@@ -27,3 +28,4 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 * **policy holder**
 * **payor role**
 * **party to an insurance policy**
+* **enrollment date**
