@@ -16,16 +16,17 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 2. It is distinguished from other indemnity contracts by distributing the risk among a group of persons through an organization.
 3. insurance policies are the specified output of a document act. (Is this right?)
 4. That document act has as participants (1) a group of persons (the **insured parties**) and (2) the organization that issues the plan. (From 2) The organization and the **primary insured persons on the policy** are parties to a legal agreement (an insurance policy).  
-5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.
+5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.  The payor role is the subject of the action specification that is a part of the insurance policy as is the payment.
 6. The enrollment date is the day that the payor and insured roles came into existence.  Or perhaps the SLGDCs that the roles concretize. (Note that the insured role is not generically dependent since one cannot transfers one's insurance benefits to another person.)
+7. An insured party role is the subject of a conditional specification that is a part of some insurance policy and is the specified output of the document act that also has the insurance policy as specified output.
 
 ## New Terms 
-* **contract**
-* **indemnity contract**
-* **insurance policy**
-* **insured parties** (role)
-* **insurance company**
-* **policy holder**
-* **payor role**
-* **party to an insurance policy**
+* **contract** - Superclass: Document and ('is specified output of' some 'document act')
+* **indemnity contract** - Superclass: contract and ('has part' some 'action specification') and ('has part' some 'objective specification') and ('has part' some 'plan specification') and ('has part' some 'conditional specification')
+* **insurance policy** - Superclass: indemnity contract and 'is specified output of' some ('document act' and ('has agent' some 'insurance company') and ('has agent' some ('bearer of' some ('collection of humans' and 'has member' only 'bearer of' some 'policy holder role')) and 'has specified output' some 'insured party role'))
+* **insured party role** - Superclass: 'role in human social process' and (inverse 'is about' some ('conditional specification' and 'is part of' some 'insurance policy')) and ('is specified output of' some ('document act' and 'has specified output' some 'insurance policy'))
+* **insurance company** - Superclass: organization and ('bearer of' some ('payor role' and ('is the concretization of' some ('socio-legal generic dependent continuant' and ('is the specified output of' some 'document act') and 'inheres in' some (organization and 'party to a insurance policy'))) and (inverse 'is about' some ('action specification' and 'part of' some 'insurance policy'))
+* **policy holder role** - Superclass; 'insured party role' and 'inheres in' some 'party to an insurance policy'
+* **payor role** - Superclass: 'role in human social process' 
+* **party to an insurance policy** - Superclass: 'party to a legal agreement' 
 * **enrollment date**
