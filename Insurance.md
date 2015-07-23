@@ -19,14 +19,20 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.  The payor role is the subject of the action specification that is a part of the insurance policy as is the payment.
 6. The enrollment date is the day that the payor and insured roles came into existence.  Or perhaps the SLGDCs that the roles concretize. (Note that the insured role is not generically dependent since one cannot transfers one's insurance benefits to another person.)
 7. An insured party role is the subject of a conditional specification that is a part of some insurance policy and is the specified output of the document act that also has the insurance policy as specified output.
+8. An enrollment date is a date  that contains the left boundary of the existence of the insured party role. 
+9. A date is a temporal interval that has a scalar measurement datum whose value is equivalent to one day.
 
 ## New Terms 
-* **contract** - Superclass: Document and ('is specified output of' some 'document act')
+* **contract** - Superclass: Document and (is_specified_output_of some 'document act')
 * **indemnity contract** - Superclass: contract and ('has part' some 'action specification') and ('has part' some 'objective specification') and ('has part' some 'plan specification') and ('has part' some 'conditional specification')
-* **insurance policy** - Superclass: indemnity contract and 'is specified output of' some ('document act' and ('has agent' some 'insurance company') and ('has agent' some ('bearer of' some ('collection of humans' and 'has member' only 'bearer of' some 'policy holder role')) and 'has specified output' some 'insured party role'))
-* **insured party role** - Superclass: 'role in human social process' and (inverse 'is about' some ('conditional specification' and 'is part of' some 'insurance policy')) and ('is specified output of' some ('document act' and 'has specified output' some 'insurance policy'))
-* **insurance company** - Superclass: organization and ('bearer of' some ('payor role' and ('is the concretization of' some ('socio-legal generic dependent continuant' and ('is the specified output of' some 'document act') and 'inheres in' some (organization and 'party to a insurance policy'))) and (inverse 'is about' some ('action specification' and 'part of' some 'insurance policy'))
-* **policy holder role** - Superclass; 'insured party role' and 'inheres in' some 'party to an insurance policy'
-* **payor role** - Superclass: 'role in human social process' 
+* **insurance policy** - Superclass: 'indemnity contract' and is_specified_output_of some ('document act' and (has_agent some 'insurance company') and (has_agent some ('collection of humans' and 'has member' only (bearer_of some 'policy holder role')))) 
+['and has_specified_output some 'insured party role'' should modify 'document act', but this is not possible while declaration is defined as having a SLGDC as specified output since roles are not generically dependent.]
+* **insured party role** - Superclass: 'role in human social processes' and (inverse 'is about' some ('conditional specification' and 'part of' some 'insurance policy')) and (is_specified_output_of some ('document act' and (has_specified_output some 'insurance policy')))
+* **insurance company** - Superclass: organization and
+('bearer of' some ('payor role' and (concretizes some ('socio-legal generically dependent continuant' and is_specified_output_of some 'document act')))) and ('bearer of' some 'party to an insurance policy') 
+and (inverse 'is about' some ('action specification' and 'part of' some 'insurance policy'))
+* **policy holder role** - Superclass: 'insured party role' and ('inheres in' some ('bearer of' some 'party to an insurance policy'))
+* **payor role** - Superclass: 'role in human social processes' 
 * **party to an insurance policy** - Superclass: 'party to a legal agreement' 
-* **enrollment date**
+* **enrollment date** - date and 'is occupied by' some ('history part' and 'has left process boundary' some 'process boundary' and ('part of' some 
+* **date** - 'temporal interval' and inverse 'is duration of' some ('measurement datum' and 'has value specification' some ('scalar value specification' and 'has value' '1' and 'has measurement unit label' 'day') 
