@@ -38,3 +38,5 @@ North Africa.
 ###New classes for OMRSE
 * **racial identity** - Superclass: 'information content entity' and ('is about' some 'Homo sapiens') and ('part of' some 'documented identity') and ('has part' some (is_specified_output_of some 'racial identification process'))
 * **racial identification process** - Superclass: 'social act' and 'planned process' and ('has specified output' some ('part of' some 'racial identity'))
+* **ethnic identity** - Superclass: 'information content entity' and ('is about' some 'Homo sapiens') and ('part of' some 'documented identity') and ('has part' some (is_specified_output_of some 'ethnic identification process'))
+* **ethnic identification process** - Superclass: 'social act' and 'planned process' and ('has specified output' some ('part of' some 'ethnic identity'))
