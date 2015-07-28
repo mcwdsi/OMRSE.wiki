@@ -31,6 +31,6 @@ North Africa.
 
 * Self-identity claims about race and ethnicity as they appear in the US Census are Information Content Entities that are intended to be a truthful statement.  They are part of a 'documented identity'.  A documented identity is "the aggregate of all data items about an entity.  Notice that a documented identity is not itself a document since a document is intended to be understood as a whole and data items about an individual are usually scattered across different documents."  
 
-* Racial identities are part of document identities and are about a person.  They have parts some specified output of a racial identity process.  Racial identity processes are social acts and planned processes.  A special case of a racial identity process is a US Census Racial identity process, which is also part of a US Census Survey and has specified output (at present) some OMB racial identification.  
+* **Racial identities** are part of document identities and are about a person.  They have parts some specified output of a **racial identity process**.  **Racial identification processes** are social acts and planned processes.  A special case of a **racial identification process** is a US Census Racial identity process, which is also part of a US Census Survey and has specified output (at present) some OMB racial identification.  
 
 * Racial identities are self-identified when they are about the same person who is the agent of the racial identification process.  This can not be represented in OWL/DL but can be captured by a SPARQL query.
