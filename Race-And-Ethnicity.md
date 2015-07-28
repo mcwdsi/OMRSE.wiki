@@ -36,5 +36,5 @@ North Africa.
 * Racial identities are self-identified when they are about the same person who is the agent of the racial identification process.  This can not be represented in OWL/DL but can be captured by a SPARQL query.
 
 ###New classes for OMRSE
-* **racial identity** - Superclass: 'information content entity' and ('is about' some 'Homo sapiens') and ('part of' some 'documented identity') and ('has part' some ('is specified output of' some 'racial identification process')
+* **racial identity** - Superclass: 'information content entity' and ('is about' some 'Homo sapiens') and ('part of' some 'documented identity') and ('has part' some (is_specified_output_of some 'racial identification process'))
 * **racial identification process** - Superclass: 'social act' and 'planned process' and ('has specified output' some ('part of' some 'racial identity'))
