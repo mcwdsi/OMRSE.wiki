@@ -19,8 +19,9 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 5.  An insurance company is an organization and bearer_of some **payor_role** that is realized by making a payment to the insured or a third party once (in the case of health insurance) health services are provided to the insured.  The payor role (in this case, not generally) is the concretization of a socio-legal generically dependent_continuant that is the specified output of some document act and inheres in an organization that is party to a insurance policy.  The payor role is the subject of the action specification that is a part of the insurance policy as is the payment.
 6. The enrollment date is the day that the payor and insured roles came into existence.  Or perhaps the SLGDCs that the roles concretize. (Note that the insured role is not generically dependent since one cannot transfers one's insurance benefits to another person.)
 7. An insured party role is the subject of a conditional specification that is a part of some insurance policy and is the specified output of the document act that also has the insurance policy as specified output.
-8. An enrollment date is a date  that contains the left boundary of the existence of the insured party role. 
+8. An enrollment start date is a date that contains the left boundary of the existence of the insured party role. 
 9. A date is a temporal interval that has a scalar measurement datum whose value is equivalent to one day.
+10. An enrollment in an insurance policy period is a temporal interval during which an organism is the bearer of an insured party role.  The enrollment in an insurance policy period is also a part of the temporal interval occupied by the life of that organism.
 
 ## New Terms 
 * **contract** - Superclass: Document and (is_specified_output_of some 'document act')
@@ -29,10 +30,20 @@ From Couch on Insurance, 3rd Edition: "while a policy of insurance, other than l
 ['and has_specified_output some 'insured party role'' should modify 'document act', but this is not possible while declaration is defined as having a SLGDC as specified output since roles are not generically dependent.]
 * **insured party role** - Superclass: 'role in human social processes' and (inverse 'is about' some ('conditional specification' and 'part of' some 'insurance policy')) and (is_specified_output_of some ('document act' and (has_specified_output some 'insurance policy')))
 * **insurance company** - Superclass: organization and
-('bearer of' some ('payor role' and (concretizes some ('socio-legal generically dependent continuant' and is_specified_output_of some 'document act')))) and ('bearer of' some 'party to an insurance policy') 
+('bearer of' some ('payer role' and (concretizes some ('socio-legal generically dependent continuant' and is_specified_output_of some 'document act')))) and ('bearer of' some 'party to an insurance policy') 
 and (inverse 'is about' some ('action specification' and 'part of' some 'insurance policy'))
 * **policy holder role** - Superclass: 'insured party role' and ('inheres in' some ('bearer of' some 'party to an insurance policy'))
-* **payor role** - Superclass: 'role in human social processes' 
+* **payer role** - Superclass: 'role in human social processes' 
 * **party to an insurance policy** - Superclass: 'party to a legal agreement' 
-* **enrollment date** - date and 'is occupied by' some ('history part' and 'has left process boundary' some 'process boundary' and ('part of' some 
+* **enrollment in an insurance policy period** - Subclass: 'temporal interval' and (inverse(exists at) ('insured part role' and 'inheres in' (some organism))) and ('part of' some ('temporal interval' and 'is temporal location of' [life of an organism]) 
+* **enrollment start date** - date and 'is occupied by' some ('history part' and 'has left process boundary' some 'process boundary' and ('part of' some 
+* **enrollment end date** - date and 'is occupied by' some ('history part' and 'has right process boundary' some 'process boundary' and ('part of' some 
 * **date** - 'temporal interval' and inverse 'is duration of' some ('measurement datum' and 'has value specification' some ('scalar value specification' and 'has value' '1' and 'has measurement unit label' 'day') 
+
+##PCORNet Enrollment
+"ENROLLMENT Domain Description: Enrollment is a concept that defines a period of time during which all medically-attended events are expected to be observed. This concept is often insurance-based, but other methods of defining enrollment are possible."
+
+"The ENROLLMENT table contains one record per unique combination of PATID, ENR_START_DATE, and BASIS.
+* What are "medically-attended events"?
+* The enrollment dates specify a period of complete data capture. This is a different notion from enrollment in an insurance plan although enrollment in an insurance plan can be the "basis" of the complete data capture.  Also, notice that the purpose of enrollment dates is to support a closed-world assumption. ("The ENROLLMENT table provides an important analytic basis for identifying periods during which medical care should be observed, for calculating person-time, and for inferring the meaning of unobserved care (ie, if care is not observed, it likely did not happen).")
+
