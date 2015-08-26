@@ -24,9 +24,9 @@ Nursing home
 ##Proposed Natural Language Definitions for Functions
 **Urgent care function** - "A function inhering in a material entity that is realized by the material entity being the site at which outpatient healthcare is provided for illness or injury that requires immediate care but does not require a visit to an emergency department."
 
-**Ambulatory surgery** - "A function inhering in a material entity that is realized by the material entity being the site at which outpatient surgical care is provided to a patient population."
+**Ambulatory surgery function** - "A function inhering in a material entity that is realized by the material entity being the site at which outpatient surgical care is provided to a patient population."
 
-**Hospice** - "A function inhering in a material entity that is realized by the material entity being the site at which inpatient palliative healthcare is provided to a patient population with a terminal prognosis."
+**Hospice function** - "A function inhering in a material entity that is realized by the material entity being the site at which inpatient palliative healthcare is provided to a patient population with a terminal prognosis."
 
 **Emergency department function** - "A function inhering in a material entity that is realized by the material entity being the site at which emergency medicine and treatment of acute illness and injury is provided to a patient population."
 
