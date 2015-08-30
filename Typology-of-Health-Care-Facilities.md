@@ -32,14 +32,20 @@ Nursing home
 
 **Physician office function**
 
-**Outpatient clinic function**
+**Outpatient clinic function** - "A function inhering in a material entity that is realized by the material entity being the site at which medical care is provided to a patient population and in which the patients receiving the medical care each stay for less than 24 hours."
 
-**Overnight dialysis function**
+**Overnight dialysis clinic function** - "A function inhering in a material entity that is realized by the material entity being the site at which hemodialysis is administered to a patient population at night or when the patient habitually sleeps."
 
-**Rehabilitation function**
+**Rehabilitation facility function**
 
-**Skilled nursing function**
+**Skilled nursing facility function**
 
-**Residential function**
+**Residential facility function**
 
 **Nursing home function**
+
+##Other relevant terms
+
+**Skilled Nursing**
+
+**Custodial Care**
