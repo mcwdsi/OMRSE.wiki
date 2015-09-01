@@ -21,6 +21,9 @@ Skilled nursing
 Residential
 Nursing home
 
+##Differentiation of Facilities
+Facilities are material entities that are differentiated according to the functions they bear and the organizations that own or administer them.
+
 ##Proposed Natural Language Definitions for Functions
 **Urgent care function** - "A function inhering in a material entity that is realized by the material entity being the site at which outpatient healthcare is provided for illness or injury that requires immediate care but does not require a visit to an emergency department."
 
@@ -43,6 +46,14 @@ Nursing home
 **Residential facility function**
 
 **Nursing home function**
+
+##Criteria of Differentiation
+
+**Outpatient, Inpatient, ER**
+
+**Type of Care**
+
+**Temporary or Permanent Living Arrangement**
 
 ##Other relevant terms
 
