@@ -47,7 +47,7 @@ Facilities are material entities that are differentiated according to the functi
 
 **Nursing home function**
 
-##Criteria of Differentiation
+##Criteria of Differentiation of Functions
 
 **Outpatient, Inpatient, ER**
 
