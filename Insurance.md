@@ -36,8 +36,8 @@ and (inverse 'is about' some ('action specification' and 'part of' some 'insuran
 * **payer role** - Superclass: 'role in human social processes' 
 * **party to an insurance policy** - Superclass: 'party to a legal agreement' 
 * **enrollment in an insurance policy period** - Subclass: 'temporal interval' and (inverse(exists at) ('insured part role' and 'inheres in' (some organism))) and ('part of' some ('temporal interval' and 'is temporal location of' [life of an organism]) 
-* **enrollment start date** - date and 'is occupied by' some ('history part' and 'has left process boundary' some 'process boundary' and ('part of' some 
-* **enrollment end date** - date and 'is occupied by' some ('history part' and 'has right process boundary' some 'process boundary' and ('part of' some 
+* **enrollment start date** - date and 'is occupied by' some ('history part' and 'has left process boundary' some ('process boundary' and ('part of' some 'enrollment in an insurance policy period'))
+* **enrollment end date** - date and 'is occupied by' some ('history part' and 'has right process boundary' some ('process boundary' and ('part of' some 'enrollment in an insurance policy period'))
 * **date** - 'temporal interval' and inverse 'is duration of' some ('measurement datum' and 'has value specification' some ('scalar value specification' and 'has value' '1' and 'has measurement unit label' 'day') 
 
 ##PCORNet Enrollment
