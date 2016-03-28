@@ -23,5 +23,6 @@ We could then model the language of a document in terms of the language DIE, but
 ###A Patient Whose Preferred Language is English
 Subclass Of: member of the population that is a bearer of a language disposition that concretizes an/the English DIE.
 
-###Person 2 speaks English. ‘English DIE’ ‘is concretized by’ some (language and ‘inheres in at all times’ some population and (‘has continuant part at all times’ (‘Person 2’ ‘is a’  (human being))))
+###Person 2 speaks Englis.h
+‘English DIE’ ‘is concretized by’ some (language and ‘inheres in at all times’ some population and (‘has continuant part at all times’ (‘Person 2’ ‘is a’  (human being))))
 
