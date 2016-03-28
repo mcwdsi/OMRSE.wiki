@@ -4,7 +4,10 @@ The need for languages as a class arises from our work representing demographic 
 
 In these slides we propose introducing directive information entities (DIEs) for languages, e.g., 'English Directive Information Entity'. These DIEs might be concretized by languages as a disposition. Note that the slides refer to MF_00000022, but this has been removed from the Mental Functioning Ontology. https://github.com/jannahastings/mental-functioning-ontology/commit/6a1231b8d973c59cb6189a6d6750632c70fdcf95
 
-## Spoken versus written language, and language as a directive information entity
+## Spoken versus written language 
+##and 
+##language as a directive information entity
+
 The Mental Health Functioning Ontology has a class with the label 'language' that are subclasses of dispositions, but this refers to human spoken language. ISO-639 was initially developed to describe literature, so way may consider creating a new class to allign ISO language codes. If we do not represent ISO codes for language in terms of MF's class for language, language DIEs could still be concretized by MFs. 
 
 ## Ontological considerations for modeling language
