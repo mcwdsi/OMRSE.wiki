@@ -1,3 +1,5 @@
-Welcome to the OMRSE wiki!
+The OMRSE documentation has moved!
 
-For an overview of OMRSE: https://github.com/mcwdsi/OMRSE/wiki/OMRSE-Overview
+It will be [here](https://mcwdsi.github.io/OMRSE/modeling/Home/) going forward.
+
+OMRSE developers should refer to the developer guides for updating and creating new documentation.
